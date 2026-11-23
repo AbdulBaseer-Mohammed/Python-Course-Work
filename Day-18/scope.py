@@ -22,10 +22,16 @@ def display():
 
 
     display()'''
-
+'''
 s = "codegnan"
 
 len = 10
 
 
 print(max(s))
+'''
+
+def f():
+    if n==2:
+        return 2
+    return n+f(n-2)
