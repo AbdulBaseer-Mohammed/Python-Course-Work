@@ -11,7 +11,7 @@ def login():
     pin = int(input("Enter the pin: "))
 
 
-    if acc_num in data and data[acc_num]["pin"] == pin:
+    if acc_num in data and data[acc_num]["Pin"] == pin:
         print("login Successful")
         return True
     else:
